@@ -1,0 +1,26 @@
+Python 3.11 or newer is recommended.
+
+(Optional) Create a virtual environment:
+
+Windows:
+python -m venv .venv
+.venv\Scripts\activate
+
+macOS/Linux:
+python3 -m venv .venv
+source .venv/bin/activate
+
+Upgrade pip:
+python -m pip install --upgrade pip
+
+Install the project dependencies:
+pip install -r requirements.txt
+
+Required packages:
+
+soccerdata
+pandas
+plotly
+mplsoccer
+scipy
+seaborn
